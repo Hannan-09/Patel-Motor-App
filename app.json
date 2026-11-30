@@ -38,6 +38,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fa2e7edc-29a2-4285-bebf-8855cc82d5af"
+      }
+    },
+    "owner": "hannan786"
   }
 }
